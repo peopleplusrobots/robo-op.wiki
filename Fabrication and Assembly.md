@@ -1,3 +1,4 @@
+## Fabrication and Assembly
 This section documents how to fabricate and assemble the _IR Adaptor Plate_. <br/>
 _ZACK TO FILL OUT_
 
