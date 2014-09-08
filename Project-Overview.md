@@ -17,5 +17,7 @@ List of awesome projects in creative robotics ... include what tech they integra
 ### Acknowledgments
 This project was initialized by Carnegie Mellon University's [Human-Machine Virtuosity](http://ideate.cmu.edu/research_themes/human_machine_virtuosity) group.
 <br/>
+Code for _Project ROBOTO_ was adapted from [Open ABB Driver](https://github.com/robotics/open-abb-driver).
+<br/>
 Contributors: [Madeline Gannon](http://madlab.cc) & [Zack Jacobson-Weaver](http://enartdezark.blogspot.com), with [Mauricio Contreras](http://) 
 
