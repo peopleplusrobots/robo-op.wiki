@@ -1,4 +1,3 @@
-## Project Overview 
 _Project ROBOTO_ is an open hardware / open software platform for hacking industrial robots.  This project integrates [Processing](http://processing.org) and [Arduino](http://arudino.cc) toolkits into existing industrial robotic workflows.  
 <br/>
 The goal of _Project ROBOTO_ is to enable designers to:
