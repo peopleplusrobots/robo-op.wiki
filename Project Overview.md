@@ -3,9 +3,9 @@ _Project ROBOTO_ is an open hardware / open software platform for hacking indust
 <br/>
 The goal of _Project ROBOTO_ is to enable designers to:
 <ul> 
-<li>quickly implement their own custom tools for _creative robotics_
-<li>share knowledge a
-<li>bypass the expensive proprietary software and hardware offered by robotics companies
+<li>quickly integrate their own custom tools for creative robotics
+<li>share knowledge across design and engineering disciplines
+<li>bypass the expensive proprietary software and hardware currently offered by robotics companies
 </ul>
 
 ***
