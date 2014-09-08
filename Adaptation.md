@@ -1,0 +1,1 @@
+This section shows how to adapt your software and hardware to a given robot configuration.
