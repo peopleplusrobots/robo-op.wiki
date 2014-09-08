@@ -11,6 +11,6 @@ Please see below for more detailed information:
 <li>[Integration](https://github.com/madelinegannon/R0BOT/wiki/Integration)</li>
 <li>[Adaptation](https://github.com/madelinegannon/R0BOT/wiki/Adaptation)</li>
 <li>[Examples](https://github.com/madelinegannon/R0BOT/wiki/Examples)</li>
-<li>[Known Issues & Future Development]https://github.com/madelinegannon/R0BOT/wiki/Issues-and-Development)</li>
+<li>[Known Issues & Future Development](https://github.com/madelinegannon/R0BOT/wiki/Issues-and-Development)</li>
 
 
