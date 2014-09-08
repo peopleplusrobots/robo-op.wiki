@@ -11,6 +11,7 @@ The goal of _Project ROBOTO_ is to enable designers to:
 ***
 
 ### Acknowledgments
-This project was initialized by Carnegie Mellon University's Human-Machine Virtuosity group.
+This project was initialized by Carnegie Mellon University's [Human-Machine Virtuosity](http://ideate.cmu.edu/research_themes/human_machine_virtuosity) group.
+<br/>
 Contributors: [Madeline Gannon](http://madlab.cc) & [Zack Jacobson-Weaver](http://enartdezark.blogspot.com), with [Mauricio Contreras](http://) 
 
