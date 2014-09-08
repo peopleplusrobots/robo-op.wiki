@@ -1,10 +1,10 @@
-This section documents how to fabricate and assemble the _IR Adaptor Plate_.
+This section documents how to fabricate and assemble the _IR Adaptor Plate_. <br/>
 _ZACK TO FILL OUT_
 
 ***
  
 ### Digital Files
-All the digital files needed to make your own adaptor plate can be downloaded _here_.
+All the digital files needed to make your own adaptor plate can be downloaded _here_. <br/>
 This _IR Adaptor Plate_ was designed to fit an ABB6640 and ABB4400 industrial robot. To learn how to customize the physical design to your specific robot, see the Integration section.
 
 ***
