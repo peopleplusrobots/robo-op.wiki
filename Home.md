@@ -1,5 +1,5 @@
 ## Welcome to _Project ROBOTO_ 
-Welcome to _Project ROBOTO_, an open platform for hacking industrial robots.  This repo contains both hardware and software that will help you quickly prototype custom [end-effectors](http://en.wikipedia.org/wiki/Robot_end_effector) for _creative robotics_.
+Welcome to _Project ROBOTO_, an open platform for hacking industrial robots.  This repo contains both hardware and software that will help you quickly prototype custom [end-effectors](http://en.wikipedia.org/wiki/Robot_end_effector) that can do crazy things with industrial robots.
 
 
 <li>[Project Overview](https://github.com/madelinegannon/R0BOT/wiki/Project-Overview)</li>
