@@ -19,6 +19,7 @@ Industrial Robots were never designed to be interactive; they were designed to r
 <b>Proximity to People</b>
 
 <b>Hacking Hardware</b>
+
 issues with high voltage power
 <br/>
 you may void your warranty (?)
