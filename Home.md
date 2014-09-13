@@ -10,6 +10,8 @@ Welcome to _Project ROBOTO_, an open platform for hacking industrial robots.  Th
 <li>[Known Issues & Future Development](https://github.com/madelinegannon/R0BOT/wiki/Issues-and-Development)</li>
 
 
+***
+
 ## Safety Considerations & Disclaimers
 Industrial Robots were never designed to be interactive; they were designed to repeat a simple task, over and over, night and day, away from soft, squishy humans.  With that in mind, we hope you will take these safety considerations very seriously:
 <br/><br/>
