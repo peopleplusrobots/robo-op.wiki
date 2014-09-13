@@ -9,7 +9,7 @@ Welcome to _Project ROBOTO_, an open platform for hacking industrial robots.  Th
 <li>[Examples](https://github.com/madelinegannon/R0BOT/wiki/Examples)</li>
 <li>[Known Issues & Future Development](https://github.com/madelinegannon/R0BOT/wiki/Issues-and-Development)</li>
 
-
+<br/><br/><br/><br/><br/><br/>
 ***
 
 ## Safety Considerations & Disclaimers
