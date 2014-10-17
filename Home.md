@@ -12,9 +12,7 @@ Welcome to _Robo.Op_, an open hardware project for hacking industrial robots (IR
 ***
 ### About Us
 This project was initialized by Carnegie Mellon University's [Human-Machine Virtuosity](http://ideate.cmu.edu/research_themes/human_machine_virtuosity) group.
+*  Code for _Robo.Op_ was inspired by [ROS](http://www.ros.org/) adapted from [Open ABB Driver](https://github.com/robotics/open-abb-driver).
+*  Contributors: [Zack Jacobson-Weaver](http://enartdezark.blogspot.com) & [Madeline Gannon](http://madlab.cc), with [Mauricio Contreras](http://code.arc.cmu.edu) 
 <br/><br/>
-Code for _Robo.Op_ was inspired by [ROS](http://www.ros.org/) adapted from [Open ABB Driver](https://github.com/robotics/open-abb-driver).
-<br/><br/>
-Contributors: [Zack Jacobson-Weaver](http://enartdezark.blogspot.com) & [Madeline Gannon](http://madlab.cc), with [Mauricio Contreras](http://code.arc.cmu.edu) 
-<br/><br/><br/>
-To get in touch, you can contact us through github or just email us at peopleplusrobots@gmail.com
+**Currently, _Robo.Op_ is configured for ABB industrial robots. If you would like to use Robo.Op but have an IR that is not an ABB brand robot, please contact us at peopleplusrobots@gmail.com so we can work with you directly to adapt the system!**
