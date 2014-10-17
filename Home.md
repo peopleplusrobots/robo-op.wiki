@@ -1,13 +1,13 @@
 ## Welcome to _Robo.Op_ 
 Welcome to _Robo.Op_, an open hardware project for hacking industrial robots (IRs).  This repo contains both hardware and software that will make it cheaper and easier to for you to customize your IR for creative use, so you can _explore the fringes of industrial robotics._
 
-<li>[Safety Considerations](https://github.com/madelinegannon/R0BOT/wiki/0.-Safety-Considerations)</li>
-<li>[Project Overview](https://github.com/madelinegannon/R0BOT/wiki/1.-Project-Overview)</li>
-<li>[Fabrication and Assembly](https://github.com/madelinegannon/R0BOT/wiki/2.-Fabrication-and-Assembly)</li>
-<li>[Integration](https://github.com/madelinegannon/R0BOT/wiki/3.-Integration)</li>
-<li>[Adaptation](https://github.com/madelinegannon/R0BOT/wiki/4.-Adaptation)</li>
-<li>[Examples](https://github.com/madelinegannon/R0BOT/wiki/5.-Examples)</li>
-<li>[Known Issues & Future Development](https://github.com/madelinegannon/R0BOT/wiki/6.-Issues-and-Developments)</li>
+*  [Safety Considerations](https://github.com/madelinegannon/R0BOT/wiki/0.-Safety-Considerations)
+*  [Project Overview](https://github.com/madelinegannon/R0BOT/wiki/1.-Project-Overview)
+*  [Hardware: Design, Fabrication & Assembly](https://github.com/peopleplusrobots/robo-op/wiki/2.-Hardware:-Design,-Fabrication-&-Assembly)
+*  [Software: Workflow & Integration](https://github.com/peopleplusrobots/robo-op/wiki/3.-Software:-Workflow-&-Integration)
+*  [Example Projects](https://github.com/peopleplusrobots/robo-op/wiki/4.-Example-Projects)
+*  [Useful Resources](https://github.com/peopleplusrobots/robo-op/wiki/5.-Useful-Resources)
+*  [Issues & Future Development](https://github.com/madelinegannon/R0BOT/wiki/6.-Issues-and-Developments)
 
 ***
 ### About Us
